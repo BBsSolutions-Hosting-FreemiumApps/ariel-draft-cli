@@ -186,11 +186,13 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .brand { display: inline-flex; align-items: center; }
 .brand-logo {
+  display: block;
   height: 52px;
   width: auto;
-  font-family: var(--font-head);
-  font-weight: 600;
+  object-fit: contain;
 }
+/* Header staat op warm wit: multiply laat de witte JPG-achtergrond exact in de achtergrond opgaan */
+.site-header .brand-logo { mix-blend-mode: multiply; }
 
 .nav-menu {
   display: flex;
@@ -780,6 +782,13 @@ ul { margin: 0; padding: 0; list-style: none; }
   align-items: center;
   justify-content: space-between;
   gap: 28px;
+}
+/* Footer is bordeaux: wit logo op een strakke witte chip (JPG heeft geen transparantie) */
+.footer-brand {
+  background: var(--white);
+  padding: 8px 18px;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-card);
 }
 .footer-brand .brand-logo { height: 46px; }
 .footer-links {
