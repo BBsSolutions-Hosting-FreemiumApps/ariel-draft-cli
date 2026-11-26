@@ -907,8 +907,11 @@ ul { margin: 0; padding: 0; list-style: none; }
   .profile-photo {
     flex: none;
     width: 100%;
-    aspect-ratio: 16 / 10;
+    aspect-ratio: 4 / 3;   /* meer verticale ruimte zodat het hoofd volledig in beeld blijft */
   }
+  /* Mobiele uitsnede per persoon: hoofd en gezicht ruim vrij, nooit afgesneden boven */
+  .profile-photo--ariel img { object-position: 50% 10%; }
+  .profile-photo--hero img { object-position: 50% 8%; }   /* Hero: hoofd/bovenlichaam centraal, minder zithouding */
 }
 
 @media (max-width: 520px) {
